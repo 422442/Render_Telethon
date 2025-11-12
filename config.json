@@ -1,0 +1,68 @@
+{
+  "smtp_settings": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email_env_var": "SENDER_EMAIL",
+    "sender_pass_env_var": "SENDER_PASS",
+    "recipient_email": "mrcatofgatsby@gmail.com"
+  },
+  "sessions": [
+    {
+      "session_name": "session_one",
+      "api_id_env_var": "API_ID_1",
+      "api_hash_env_var": "API_HASH_1",
+      "jobs": [
+        { 
+          "job_name": "Hey Devops",
+          "source_link": "https://t.me/c/2593408136/7124", 
+          "target_link": "https://t.me/c/3193325810/4339",
+          "progress_file": "progress_hey_devops.json" 
+        },
+        { 
+          "job_name": "BossCoder Course",
+          "source_link": "https://t.me/c/2593408136/7188", 
+          "target_link": "https://t.me/c/3193325810/4342",
+          "progress_file": "progress_bosscoder_course.json" 
+        }
+      ]
+    },
+    {
+      "session_name": "session_two",
+      "api_id_env_var": "API_ID_2",
+      "api_hash_env_var": "API_HASH_2",
+      "jobs": [
+        { 
+          "job_name": "Code Eater Course",
+          "source_link": "https://t.me/c/2593408136/7326", 
+          "target_link": "https://t.me/c/3193325810/4344",
+          "progress_file": "progress_code_eater_course.json" 
+        },
+        { 
+          "job_name": "Hitesh Choudhary Python",
+          "source_link": "https://t.me/c/2593408136/8171", 
+          "target_link": "https://t.me/c/3193325810/4346",
+          "progress_file": "progress_hitesh_python.json" 
+        }
+      ]
+    },
+    {
+      "session_name": "session_three",
+      "api_id_env_var": "API_ID_3",
+      "api_hash_env_var": "API_HASH_3",
+      "jobs": [
+        { 
+          "job_name": "Aptitude (Coding nipples)",
+          "source_link": "https://t.me/c/2593408136/7446", 
+          "target_link": "https://t.me/c/3193325810/4348",
+          "progress_file": "progress_aptitude_cn.json" 
+        },
+        { 
+          "job_name": "DSA C++ (Coding nipples)",
+          "source_link": "https://t.me/c/2593408136/7445", 
+          "target_link": "https://t.me/c/3193325810/4350",
+          "progress_file": "progress_dsa_cpp_cn.json" 
+        }
+      ]
+    }
+  ]
+}

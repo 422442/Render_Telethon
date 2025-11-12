@@ -1,0 +1,4 @@
+telethon
+hachoir
+opencv-python-headless
+python-dotenv
